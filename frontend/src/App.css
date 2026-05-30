@@ -1,0 +1,293 @@
+/* =========================================
+GLOBAL STYLES
+========================================= */
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+/* =========================================
+MAIN APP LAYOUT
+========================================= */
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =========================================
+SIDEBAR
+========================================= */
+
+.sidebar {
+  width: 250px;
+  background: #111827;
+  padding: 20px;
+  border-right: 1px solid #1f2937;
+}
+
+.logo {
+  color: #3b82f6;
+  margin-bottom: 40px;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+}
+
+.menu li {
+  padding: 15px;
+  margin-bottom: 10px;
+  background: #1e293b;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu li:hover {
+  background: #2563eb;
+}
+
+/* =========================================
+MAIN CONTENT
+========================================= */
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* =========================================
+TOPBAR
+========================================= */
+/* =========================================
+TOPBAR
+========================================= */
+
+.topbar {
+  display: flex;
+
+  /* Put title and search in separate rows on small screens */
+  flex-wrap: wrap;
+
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 20px;
+
+  margin-bottom: 30px;
+}
+
+/* Search section */
+.search-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* Search input */
+.search-box input {
+  padding: 12px;
+  width: 320px;
+
+  border: none;
+  border-radius: 8px;
+  outline: none;
+
+  font-size: 15px;
+}
+
+/* Search button */
+.search-box button {
+  padding: 12px 18px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #2563eb;
+  color: white;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+}
+
+.search-box button:hover {
+  background: #1d4ed8;
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+
+  .topbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-box input {
+    width: 100%;
+  }
+}
+
+
+/* =========================================
+SEARCH RESULTS
+========================================= */
+
+.results {
+  margin-bottom: 20px;
+}
+
+.result-card {
+  background: #1e293b;
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.result-card:hover {
+  background: #334155;
+}
+
+/* =========================================
+ANALYTICS CARDS
+========================================= */
+
+.cards-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.analytics-card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 15px;
+  width: 280px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.analytics-card h2 {
+  margin-bottom: 20px;
+  color: #60a5fa;
+}
+
+.metric {
+  color: #94a3b8;
+  margin-top: 15px;
+}
+
+/* =========================================
+CHART SECTION
+========================================= */
+
+.chart-container {
+  background: #1e293b;
+  padding: 20px;
+  margin-top: 30px;
+  border-radius: 15px;
+}
+
+/* =========================================
+LOADING
+========================================= */
+
+.loading {
+  color: #60a5fa;
+  font-size: 18px;
+}
+
+/* =========================================
+VIDEO ANALYTICS SECTION
+========================================= */
+
+.video-section {
+  margin-top: 40px;
+}
+
+/* Grid layout for videos */
+
+.video-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(auto-fit, minmax(300px, 1fr));
+
+  gap: 20px;
+
+  margin-top: 20px;
+}
+
+/* Single video card */
+
+.video-card {
+
+  background: #1e293b;
+
+  border-radius: 15px;
+
+  overflow: hidden;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+
+  transition: 0.3s;
+}
+
+/* Hover effect */
+
+.video-card:hover {
+
+  transform: translateY(-5px);
+}
+
+/* Thumbnail */
+
+.video-card img {
+
+  width: 100%;
+
+  height: 180px;
+
+  object-fit: cover;
+}
+
+/* Content */
+
+.video-card h3 {
+
+  padding: 15px;
+
+  font-size: 16px;
+
+  min-height: 70px;
+
+  color: #ffffff;
+}
+
+/* Metrics */
+
+.video-card p {
+
+  padding-left: 15px;
+
+  padding-right: 15px;
+
+  color: #cbd5e1;
+
+  font-size: 14px;
+}
+
+/* Bottom spacing */
+
+.video-card p:last-child {
+
+  padding-bottom: 15px;
+}
